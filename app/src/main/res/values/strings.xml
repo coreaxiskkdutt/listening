@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Listening</string>
+
+    <string name="status_active">Recording Active</string>
+    <string name="status_recording_active">Recording Call</string>
+    <string name="status_requesting">Connecting to recorder</string>
+    <string name="status_disconnected">Recorder Disconnected — Tap to Retry</string>
+    <string name="status_hint_active">Every incoming and outgoing call is recorded automatically.</string>
+    <string name="status_hint_mic">Speaker mode — speakerphone is enabled during calls. No Developer options needed.</string>
+    <string name="status_recording_mic">Recording Call (speaker mode)</string>
+    <string name="status_hint_disconnected">Run start_adb_recorder.bat, then tap this card.</string>
+
+    <string name="master_switch">Auto-record</string>
+    <string name="empty_recordings">No recordings yet</string>
+    <string name="recording_meta">%1$s • %2$s • %3$s</string>
+
+    <string name="play">Play or pause</string>
+    <string name="share">Share recording</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete recording?</string>
+    <string name="delete_message">%1$s will be removed permanently.</string>
+
+    <string name="channel_name">Listening call monitoring</string>
+    <string name="notification_monitoring">Monitoring calls — auto-record enabled</string>
+    <string name="notification_recording">Recording %1$s</string>
+    <string name="notification_recording_mic">Recording %1$s (speaker mode)</string>
+    <string name="notification_failed">Capture unavailable — start the ADB recorder</string>
+</resources>

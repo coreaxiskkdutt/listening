@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-mergeDebugResources-36:/layout/item_recording.xml",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/layout/item_recording.xml"
+    }
+]

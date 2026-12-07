@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/xml_file_paths.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/layout_activity_main.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/layout_item_recording.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/layout/item_recording.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/drawable_ic_stat_mic.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/drawable/ic_stat_mic.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/drawable_ic_play.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/drawable_ic_pause.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/drawable_ic_delete.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/drawable_bg_status_dot.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/drawable/bg_status_dot.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/drawable_ic_share.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.kitsumed.shizucallrecorder.app-debug-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.kitsumed.shizucallrecorder.app-main-39:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
